@@ -176,14 +176,14 @@ kubectl rollout status deployment/react-vite-deployment -n react-app
 
 The repository evidence shows two deployed application states:
 
-| Version | Evidence |
+| Version | Screenshot |
 |---|---|
 | Initial EKS deployment | [Application Version 1](docs/screenshots/09-application/01-eks-application-version-1.png) |
 | Deployment after GitHub push | [Application Version 2](docs/screenshots/09-application/02-eks-application-version-2.png) |
 
 The second version was triggered through the configured GitHub webhook and completed successfully through Jenkins.
 
-## Selected implementation evidence
+## Selected implementation screenshots
 
 ### AWS and Jenkins server
 
