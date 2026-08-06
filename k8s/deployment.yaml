@@ -1,10 +1,12 @@
 apiVersion: apps/v1
 kind: Deployment
+
 metadata:
   name: react-vite-deployment
   namespace: react-app
   labels:
     app: react-vite
+
 spec:
   replicas: 2
 
